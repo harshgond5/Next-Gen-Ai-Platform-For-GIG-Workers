@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Registration - GigWorkerAI</title>
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #004f9f;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #004f9f;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100%;
+        }
+        .form-section {
+            margin-bottom: 20px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #004f9f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #003b7a;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #004f9f;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Daily Hustlers - Worker Registration</h1>
+    </header>
+
+    <!-- Registration Form Container -->
+    <div class="container">
+        <h2>Create Your Account</h2>
+        <form>
+            <!-- Personal Details Section -->
+            <div class="form-section">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-section">
+                <label for="aadhar number">Aadhar Number</label>
+                <input type="aadhar" id="aadhar" placeholder="Enter your Aadhar  No." required>
+            </div>
+            <div class="form-section">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-section">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password" required>
+            </div>
+            <div class="form-section">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <!-- Work Details Section -->
+            <div class="form-section">
+                <label for="category">Work Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="writing">Plumber</option>
+                    <option value="delivery">Delivery </option>
+                    <option value="design">Carpenter</option>
+                    <option value="programming">Programming & Tech</option>
+                    <option value="marketing">Marketing & Sales</option>
+                    <!-- Add more categories as needed -->
+                </select>
+            </div>
+            <div class="form-section">
+                <label for="experience">Years of Experience</label>
+                <select id="experience" required>
+                    <option value="">Select Experience</option>
+                    <option value="0">0 Years (Fresher)</option>
+                    <option value="1">1 Year</option>
+                    <option value="2">2 Years</option>
+                    <option value="3">3 Years</option>
+                    <option value="4">4+ Years</option>
+                </select>
+            </div>
+            <div class="form-section">
+                <label for="skills">Skills (Comma Separated)</label>
+                <input type="text" id="skills" placeholder="e.g., Plumbing, Delivery, Carpentering, Marketing, Python" required>
+            </div>
+
+            <!-- Address Section -->
+            <div class="form-section">
+                <label for="address">Address</label>
+                <textarea id="address" placeholder="Enter your address" rows="3"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit">Register Now</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Daily Hustlers All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

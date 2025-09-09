@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Workers - Daily Hustlers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #004f9f;
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+        }
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .review-header h2 {
+            margin: 0;
+        }
+        .review-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .review-table th, .review-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .review-table th {
+            background-color: #004f9f;
+            color: white;
+        }
+        .rating {
+            color: #FFD700;
+        }
+        .status-completed {
+            color: green;
+        }
+        .status-pending {
+            color: orange;
+        }
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            text-align: center;
+            color: #004f9f;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Review Your Workers</h1>
+    </header>
+
+    <!-- Review Container -->
+    <div class="container">
+        <div class="review-header">
+            <h2>Worker Feedback</h2>
+            <a href="dashboard.html" class="back-button">Back to Dashboard</a>
+        </div>
+
+        <!-- Review Table -->
+        <table class="review-table">
+            <thead>
+                <tr>
+                    <th>Worker Name</th>
+                    <th>Job Title</th>
+                    <th>Rating</th>
+                    <th>Status</th>
+                    <th>Review</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John D.</td>
+                    <td>Plumber</td>
+                    <td>
+                        <span class="rating">★★★★★</span> 5/5
+                    </td>
+                    <td class="status-completed">Completed</td>
+                    <td><button>Leave Review</button></td>
+                </tr>
+                <tr>
+                    <td>Sarah K.</td>
+                    <td>Carpenter</td>
+                    <td>
+                        <span class="rating">★★★★☆</span> 4/5
+                    </td>
+                    <td class="status-completed">Completed</td>
+                    <td><button>Leave Review</button></td>
+                </tr>
+                <tr>
+                    <td>Alex P.</td>
+                    <td>Delivery Driver</td>
+                    <td>
+                        <span class="rating">★★★☆☆</span> 3/5
+                    </td>
+                    <td class="status-pending">Pending</td>
+                    <td><button disabled>Leave Review</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

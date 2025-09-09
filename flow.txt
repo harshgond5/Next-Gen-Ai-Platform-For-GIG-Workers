@@ -1,0 +1,34 @@
+├── /pages
+  │    ├── index.html           (Identify User)
+  │    ├── employer-login.html
+  │    ├── employer-dashboard.html
+  │    ├── post-job.html
+  │    ├── view-applications.html
+  │    ├── hire-worker.html
+  │    ├── payment.html
+  │    ├── worker-login.html
+  │    ├── worker-dashboard.html
+  │    ├── apply-job.html
+  │    ├── track-applications.html
+  │    ├── payment-processing.html
+  ├── /css
+  │    └── style.css            (based on your current one)
+  ├── /js
+  │    └── main.js              (handles all basic dynamic functions)
+
+
+Folder/File Path	Purpose
+/pages/index.html	Choose role: Employer or Worker
+/pages/employer-login.html	Employer Register/Login
+/pages/worker-login.html	Worker Register/Login
+/pages/employer-dashboard.html	Employer dashboard
+/pages/post-job.html	Post jobs
+/pages/view-applications.html	View applications from workers
+/pages/hire-worker.html	Hire selected worker
+/pages/payment.html	Payment processing
+/pages/worker-dashboard.html	Worker dashboard
+/pages/apply-job.html	Worker applies for jobs
+/pages/track-applications.html	Worker tracks their applications
+/pages/payment-processing.html	Worker payment after job completion
+/css/style.css	Full website styling
+/js/main.js	Main JavaScript handling everything

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Jobs - Daily Hustlers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #004f9f;
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #004f9f;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .job-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .job-info {
+            flex: 1;
+        }
+        .job-title {
+            font-size: 20px;
+            color: #004f9f;
+            margin-bottom: 10px;
+        }
+        .job-description {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .job-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .apply-button {
+            padding: 10px 20px;
+            background-color: #004f9f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .apply-button:hover {
+            background-color: #003d7a;
+        }
+        .filter-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .filter-section select {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Daily Hustlers</h1>
+        <nav>
+            <a href="home_page.html">Home</a>
+            <a href="employer registration.html">Employer Registration</a>
+            <a href="gig worker registration.html">Gig Worker Registration</a>
+            <a href="view job.html">View Jobs</a>
+            <a href="apply job gig .html">Request Gig Worker</a>
+            <a href="coustmer details for gig worker .html">Job Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="review employers.html">Review Employer</a>
+            <a href="review gig workers.html">Review Gig Worker</a>
+            <a href="services.html">Services</a>
+            <a href="workers to track application.html">Workers to Track Application</a>
+        </nav>
+    </header>
+
+    <!-- Job Listings Section -->
+    <div class="container">
+        <h2 class="section-title">Available Jobs for Gig Workers</h2>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <select>
+                <option value="all">All Categories</option>
+                <option value="plumber">Plumber</option>
+                <option value="carpenter">Carpenter</option>
+                <option value="delivery">Delivery & Logistics</option>
+                <option value="tech">Programming & Tech</option>
+                <option value="marketing">Marketing & Sales</option>
+            </select>
+
+            <select>
+                <option value="all">All Locations</option>
+                <option value="new-york">New York</option>
+                <option value="los-angeles">Los Angeles</option>
+                <option value="chicago">Chicago</option>
+                <option value="miami">Miami</option>
+            </select>
+        </div>
+
+        <!-- Job Cards Section -->
+        <div class="job-card">
+            <div class="job-info">
+                <div class="job-title">Plumber Needed for Residential Repair</div>
+                <div class="job-description">We need an experienced plumber to fix plumbing issues in a residential home. The work involves pipe repairs and fixture replacements.</div>
+            </div>
+            <div class="job-footer">
+                <div>Location: Delhi</div>
+                <a href="apply job gig .html"><button class="apply-button">Accept</button></a>
+            </div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-info">
+                <div class="job-title">Carpenter for Custom Furniture</div>
+                <div class="job-description">Looking for a skilled carpenter to create custom furniture pieces for our office. Must have previous experience and quality craftsmanship.</div>
+            </div>
+            <div class="job-footer">
+                <div>Location: Noida</div>
+                <a href="apply job gig .html"><button class="apply-button">Accept</button></a>
+            </div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-info">
+                <div class="job-title">Delivery Driver for E-Commerce</div>
+                <div class="job-description">We are looking for delivery drivers to transport packages across the city. Must have your own vehicle and be available for flexible hours.</div>
+            </div>
+            <div class="job-footer">
+                <div>Location: Greater Noida</div>
+                <a href="apply job gig .html"><button class="apply-button">Accept</button></a>
+            </div>
+        </div>
+
+        <!-- More jobs can be added below -->
+    </div>
+
+</body>
+</html>

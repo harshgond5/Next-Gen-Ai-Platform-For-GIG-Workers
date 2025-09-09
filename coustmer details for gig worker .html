@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - Daily Hustlers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #004f9f;
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #004f9f;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .repair-details, .customer-details {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .details-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .detail-card {
+            flex: 1;
+            margin-right: 20px;
+            margin-bottom: 20px;
+        }
+        .detail-card:last-child {
+            margin-right: 0;
+        }
+        .payment-button {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background-color: #004f9f;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .payment-button:hover {
+            background-color: #003b7a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Daily Hustlers</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#jobs">View Jobs</a>
+            <a href="#profile">Profile</a>
+            <a href="#logout">Logout</a>
+        </nav>
+    </header>
+
+    <!-- Job Details Section -->
+    <div class="container">
+        <h2 class="section-title">Job Details: Plumber Repair</h2>
+
+        <!-- Repair Details Section -->
+        <div class="repair-details">
+            <h3>Repair Details</h3>
+            <p><strong>Job Title:</strong> Plumber Needed for Residential Repair</p>
+            <p><strong>Description:</strong> We need an experienced plumber to fix plumbing issues in a residential home. The work involves pipe repairs, fixture replacements, and leak fixing.</p>
+            <p><strong>Location:</strong> 123 Residential Avenue, New York, NY</p>
+            <p><strong>Estimated Time:</strong> 3-5 hours</p>
+            <p><strong>Materials Needed:</strong> Pipes, Wrenches, Seals, Fixtures</p>
+        </div>
+
+        <!-- Customer Details Section -->
+        <div class="customer-details">
+            <h3>Customer Details</h3>
+            <div class="details-container">
+                <div class="detail-card">
+                    <p><strong>Customer Name:</strong> John Doe</p>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                </div>
+                <div class="detail-card">
+                    <p><strong>Email:</strong> johndoe@example.com</p>
+                    <p><strong>Address:</strong> 123 Residential Avenue, New York, NY</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Receive Payment Button -->
+        <a href="payment-page.html" class="payment-button">Receive Payment</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Application - Daily Hustlers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #004f9f;
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+        }
+        .track-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .track-header h2 {
+            margin: 0;
+        }
+        .track-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .track-table th, .track-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .track-table th {
+            background-color: #004f9f;
+            color: white;
+        }
+        .status-pending {
+            color: orange;
+        }
+        .status-accepted {
+            color: green;
+        }
+        .status-rejected {
+            color: red;
+        }
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            text-align: center;
+            color: #004f9f;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Track Your Application</h1>
+    </header>
+
+    <!-- Tracking Application Container -->
+    <div class="container">
+        <div class="track-header">
+            <h2>My Application Status</h2>
+            <a href="home_page.html" class="back-button">Back to Home</a>
+        </div>
+
+        <!-- Application Status Table -->
+        <table class="track-table">
+            <thead>
+                <tr>
+                    <th>Job Title</th>
+                    <th>Employer</th>
+                    <th>Status</th>
+                    <th>Applied On</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Plumber</td>
+                    <td>ABC Plumbing</td>
+                    <td class="status-pending">Pending</td>
+                    <td>2024-12-10</td>
+                    <td><button disabled>View Details</button></td>
+                </tr>
+                <tr>
+                    <td>Carpenter</td>
+                    <td>XYZ Furniture</td>
+                    <td class="status-accepted">Accepted</td>
+                    <td>2024-12-12</td>
+                    <td><button onclick="window.location.href='contact_employer.html'">Contact Employer</button></td>
+                </tr>
+                <tr>
+                    <td>Delivery Driver</td>
+                    <td>Speedy Logistics</td>
+                    <td class="status-rejected">Rejected</td>
+                    <td>2024-12-08</td>
+                    <td><button disabled>View Details</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
